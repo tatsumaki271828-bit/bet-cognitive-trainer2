@@ -1,0 +1,19 @@
+{
+  "name": "BET Cognitive Trainer",
+  "short_name": "BET Lab",
+  "description": "Scientifically grounded Brain Endurance Training & cognitive task measurement app",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b0f",
+  "theme_color": "#090b0f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
